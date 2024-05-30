@@ -25,6 +25,4 @@ Do **NOT** use `npm version xxx` as this will auto-increment, auto-tag, and auto
 
 # History
 
-See also !92
-
-[//]: <> (TODO: What did this link to?)
+See also [!92](https://gitlab.com/inq-seeds/moved2github-boilerplate/-/merge_requests/92)

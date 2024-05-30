@@ -6,8 +6,6 @@ While I still believe that is possible, the **cost** of Electron has been *much 
 
 Here's **how much time** I've spent on Electron-related activities as of October 23, 2019. See [timesheet excerpt](https://drive.google.com/open?id=15iDyb0LFi8NSYjO8DFREOaSXhJUrv1Mv) for source data.
 
-[//]: <> (TODO: This Google Drive link isn't public)
-
 - **86 hours** total
 - subtotal **30 hours** for Electron engineering and configuration for our build process
 - subtotal **32 hours** for Electron dictating use of Webpack (with subsequent reorganization)
