@@ -1,9 +1,9 @@
 **[Home](Home)**
 
-**[User Manual](User/User-Manual-Index)**
+**User Manual**
 - [Dataset Editing for Curriculum Development](Dataset-Editing-for-Curriculum-Development)
 
-**[Developer Manual](Developer-Manual-Index)**
+**Developer Manual**
 
 Coding Practices
 - [Workflow for New Developers](Workflow-for-New-Developers)
