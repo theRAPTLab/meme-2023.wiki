@@ -32,3 +32,6 @@ Design Notes
 - [Reference Build Differences](Reference-Build-Differences)
 - [Design Settings Manager](Design-Settings-Manager)
 - [Why Electron?](Why-Electron)
+
+Deprecated
+- [Deploy Electron pre‐2023](Deploy-Electron-pre‐2023)
