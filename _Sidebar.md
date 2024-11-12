@@ -8,11 +8,6 @@
 Installation
 - [Install and Run -- see README.md](../blob/master/README.md)
 
-Coding Practices
-- [Workflow for New Developers](Workflow-for-New-Developers)
-- [Versioning](Versioning)
-- [Module Style](Module-Style)
-
 Setting Up End-User Projects
 - [Dataset Management](Dataset-Management)
 
@@ -21,6 +16,13 @@ Deploying
 - [Electron Code Signing README-signing.md](../blob/master/README-signing.md)
 - [Digital Ocean Deployment](Digital-Ocean-Deployment)
 - [Updating MEME for 2021+](Tooling-Updates-2021)
+
+---
+
+Coding Practices
+- [Workflow for New Developers](Workflow-for-New-Developers)
+- [Versioning](Versioning)
+- [Module Style](Module-Style)
 
 Background
 - [Developer Colophon](Developer-Colophon)
