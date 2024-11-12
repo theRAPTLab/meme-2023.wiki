@@ -1,7 +1,11 @@
 **[Home](Home)**
 
+---
+
 **User Manual**
 - [Dataset Editing for Curriculum Development](Dataset-Editing-for-Curriculum-Development)
+
+---
 
 **Developer Manual**
 
@@ -17,7 +21,7 @@ Deploying
 - [Digital Ocean Deployment](Digital-Ocean-Deployment)
 - [Updating MEME for 2021+](Tooling-Updates-2021)
 
----
+--
 
 Coding Practices
 - [Workflow for New Developers](Workflow-for-New-Developers)
