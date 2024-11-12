@@ -1,4 +1,6 @@
-As of 2023-09-30, these are deprecated instructions for deploying Electron.  Kept for archival purposes.  See [Deploy Electron](Deploy-Electron) for current instructions
+# DEPRECATED
+
+As of 2023-09-30, these are **deprecated** instructions for deploying Electron.  Kept for archival purposes.  See [Deploy Electron](Deploy-Electron) for current instructions
 
 ---
 
