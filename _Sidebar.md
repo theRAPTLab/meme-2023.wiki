@@ -15,8 +15,7 @@ Setting Up End-User Projects
 
 Deploying
 - [Deploy Electron](Deploy-Electron)
-- [Electron Code Signing](Electron-Code-Signing)
-- [Electron on Windows](Electron-on-Windows)
+- [Electron Code Signing README-signing.md](../blob/master/README-signing.md)
 - [Digital Ocean Deployment](Digital-Ocean-Deployment)
 - [Updating MEME for 2021+](Tooling-Updates-2021)
 
@@ -34,4 +33,7 @@ Design Notes
 - [Why Electron?](Why-Electron)
 
 Deprecated
+- [Electron Code Signing](Electron-Code-Signing)
+- [Electron on Windows](Electron-on-Windows)
 - [Deploy Electron pre‐2023](Deploy-Electron-pre‐2023)
+- [Tooling Updates 2021](Tooling-Updates-2021)
