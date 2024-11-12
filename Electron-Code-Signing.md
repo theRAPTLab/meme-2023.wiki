@@ -1,5 +1,7 @@
 # Catalina Notarization and Codesigning
 
+DEPRECATED 
+
 See [README-signing.md](https://gitlab.com/inq-seeds/boilerplate/-/blob/dev-src/signnotarize/README-signing.md) for current instructions (as of April 2023).
 
 These instructions are the original ca. 2020 instructions.
