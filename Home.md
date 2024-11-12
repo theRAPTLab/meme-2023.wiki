@@ -13,15 +13,15 @@ NOTE: GitLab-originated "Merge Requests" are in the github repo as "Issues" labe
 - [v1.1.0](https://github.com/theRAPTLab/meme/releases/tag/v1.1.0-final) -- 2/11/2020 for the February 2020 IU study.
 - [v1.0.0](https://github.com/theRAPTLab/meme/releases/tag/v1.0.0-final) -- 11/19/2019 for the November 18, 2019 Rutgers study
 
-**USER MANUAL**
+# About the Docs
 
-General instructions for researchers setting up MEME applications.  This assumes some degree of technical knowledge.  (See sidebar index)
+See the sidebar for a table of contents.
+
+**USER MANUAL** -- General instructions for researchers setting up MEME applications.  This assumes some degree of technical knowledge.
 
 If you would like to try MEME in your setting, please visit [modelingandevidence.org](http://modelingandevidence.org/) for more information about the MEME project.
 
-**DEVELOPER MANUAL**
-
-The developer manual covers (see sidebar index)
+**DEVELOPER MANUAL** -- The developer manual covers
 - setting up and running the code
 - coding practices if you will be contributing code
 - building and deploying Electron apps
