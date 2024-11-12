@@ -5,6 +5,9 @@
 
 **Developer Manual**
 
+Installation
+- [Install and Run -- see README.md](../blob/master/README.md)
+
 Coding Practices
 - [Workflow for New Developers](Workflow-for-New-Developers)
 - [Versioning](Versioning)
