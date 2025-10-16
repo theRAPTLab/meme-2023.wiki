@@ -3,6 +3,7 @@
 ---
 
 **User Manual**
+- [Units](Units)
 - [Dataset Editing for Curriculum Development](Dataset-Editing-for-Curriculum-Development)
 
 ---
