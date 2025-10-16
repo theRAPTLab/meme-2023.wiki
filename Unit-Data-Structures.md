@@ -1,6 +1,6 @@
 # Table of Contents
 - [Units Folder Structure](#units-folder-structure)
-- [Units YAML Data Structure(#units-yaml-data-structure)
+- [Units YAML Data Structure](#units-yaml-data-structure)
 
 ---
 
