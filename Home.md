@@ -18,14 +18,14 @@ NOTE: GitLab-originated "Merge Requests" are in the github repo as "Issues" labe
 See the sidebar for a table of contents.
 
 
-**USER MANUAL**
+## USER MANUAL
 
 General instructions for researchers setting up MEME applications.  This assumes some degree of technical knowledge.
 
 If you would like to try MEME in your setting, please visit [modelingandevidence.org](http://modelingandevidence.org/) for more information about the MEME project.
 
 
-**DEVELOPER MANUAL**
+## DEVELOPER MANUAL
 
 The developer manual covers
 - setting up and running the code
