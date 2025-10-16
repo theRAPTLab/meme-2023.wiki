@@ -1,11 +1,10 @@
-<< [[Units](https://github.com/theRAPTLab/meme-2023/wiki/Units)](Units)
+<< [Units](Units)
 
 ---
 
 # Table of Contents
-
-- [[Add a Unit](https://github.com/theRAPTLab/meme-2023/wiki/add-a-unit)](add-a-unit)
-- [[Using Units](https://github.com/theRAPTLab/meme-2023/wiki/using-units)](using-units)
+- [Add a Unit](add-a-unit)
+- [Using Units](using-units)
 
 ---
 
@@ -18,7 +17,7 @@ Units are defined via folders and files in the root repo directory.
 # Add a Unit
 
 > [!IMPORTANT]
-> **ALWAYS** **[[test units](https://github.com/theRAPTLab/meme-2023/wiki/using-units#validation-and-testing-units)](#validation-and-testing-units)** before adding them to a **production** server!!!
+> **ALWAYS** **[test units](#validation-and-testing-units)** before adding them to a **production** server!!!
 
 Add units by simply adding new unit definitions and folders to the `/units/` folder.
 
@@ -33,7 +32,7 @@ Add units by simply adding new unit definitions and folders to the `/units/` fol
 4. Add any resource files into the `resources` folder, e.g. pdfs, images, html pages, etc.
 5. Create a `YAML` file -- it's probably easiest to copy an existing YAML file.
    The name of the yaml file actually doesn't matter.  In fact you can add multiple YAML files and they'd all load.
-6. Update Label, Resources, Ratings, and CommentTypes definitions in the YAML file.  Refer to the [[Unit Data Structures](https://github.com/theRAPTLab/meme-2023/wiki/Unit-Data-Structures)](Unit-Data-Structures) page for more information.
+6. Update Label, Resources, Ratings, and CommentTypes definitions in the YAML file.  Refer to the [Unit Data Structures](Unit-Data-Structures) page for more information.
 7. Restart the server to load the new units
 
 > [!IMPORTANT]
@@ -47,13 +46,11 @@ Add units by simply adding new unit definitions and folders to the `/units/` fol
 ## Validation and Testing Units
 
 The server will do basic validation of the yaml files when the app loads, checking:
-
 - Required fields are present
 - Field types (string, integer, etc)
 - Valid folder names (no spaces, letters, numbers, underscore, and hyphen only)
 
 In general, whenever you edit a unit, you should:
-
 1. Run `npm run dev` on a local dev machine
 2. Review the terminal log -- if there are any validation errors, they will appear as red error messages.
 3. Fix the validation errors
@@ -64,7 +61,6 @@ In general, whenever you edit a unit, you should:
 # Using Units
 
 A few key points:
-
 - Units are loaded when the MEME app is started (e.g. via `npm start` or `npm run dev`).
 - Units are determined by a `unitId` variable that is stored with the model.  The `unitId` is the folder name.
 
@@ -84,25 +80,21 @@ You can add, modify, or remove units with some caveats, see below.  Use the Clas
 > Always **test units** after making any changes and fix any validation issues before adding them to a production server.  
 
 You can safely **add** units by:
-
 1. Define and upload your unit definitions and resources to the server
 2. Open the Admin interface and in the Classrooms panel, click "**Reload Units**".
-   This will cause the server to re-read the unit definitions from disk and 
+This will cause the server to re-read the unit definitions from disk and 
 
 It is relatively safe to **modify** exiting unit parameters, especially things like labels:
-
 - `label`
 - resources: `label`, `notes`, `type`, `url`
 - ratings: `label`, `rating`, `svgdefKey`
 - commentTypes: `label`
 
 But be VERY careful with changing **ids** (or `slug`).  Changing these values can lead to unexpected behavior.
-
 - resources: Changing the `id` can lead to issues for existing models if evidence has already been linked to a resource.
 - commentTypes: Adding or removing prompts for an existing comment type should be gracefully handled.  Data is preserved and shouldn't result in an error.  Though some prompts may be mapped to different prompts.
 
 AND, be very careful **removing** any unit definition!!  It is generally not recommended and can lead to issues for any models that already make use of a feature.  The app should mostly gracefully fall back to resources that are not found, but the app will display error messages or fail silently.  There is no migration code.
-
 - resources: Removing a resource can lead to errors if an evidence link has already been created.
 - commentType: Removing a commentType should be handled gracefully, but the comment will have a "not found"n error displayed.
 - ratings: Removing a rating can lead to unexpected behavior.
