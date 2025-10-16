@@ -53,8 +53,13 @@ commentTypes: [...]
 > And then you can easily copy the files to other units.
 > Use caution though because if you re-define one of the objects, they can clobber each other.
 
+## `label`
+`label` is a human readable name for the unit.  It appears on:
+- Classroom Admin Panel list of of units
+- Model Select View -- The active unit is displayed in the "Create New Model: xxxx Unit" button
+- Model View -- The model's unit is displayed in the lower left
 
-#### `resources`
+## `resources`
 Resources are an array consisting of 5 items:
 - `id` -- numeric id used for the footnote
 - `label` -- human readable label for the evidence
@@ -62,7 +67,7 @@ Resources are an array consisting of 5 items:
 - `type` -- determines the icon displayed, e.g. `idea`
 - `url` -- A filename reference or a URL.
 
-Valid `types`
+Valid `types` (see `EVResourceTypeIcon.jsx`)
 ```
 const RESOURCE_TYPES = {
   simulation: ImageIcon,
@@ -94,7 +99,7 @@ resources:
     url: 'Resource 5_Water Quality Report.pdf'
 ```
 
-#### `ratings`
+## `ratings`
 Ratings are an array of 3 items:
 - `label` -- human readable label for the rating
 - `rating` -- a numeric value, generally from positive to negative
@@ -120,11 +125,26 @@ ratings:
     svgdefKey: 'ratingsDisagree'
 ```
 
-#### `commentTypes`
+## `commentTypes`
 Comment Types are arrays with 3 items:
 - `slug` -- a comment type id
 - `label` -- human readable label for the comment type -- this is displayed in the comment type selector dropdown
 - `prompts` -- an array of prompts that define one or more questions with either text answers or dropdown menu answers.
+
+**Prompt Formats** are:
+- `text` -- data is stored as a single string
+- `dropdown` (menu) -- single-select, single-view
+- `checkbox` (multi-select) -- multi-select, multi-view
+ data is stored as a single delimited (\n) string so that it is human readable
+ The format is '<optionLabel>\n', e.g.
+    ```
+    Apples\n
+    Banana\n
+    Orange
+    ```
+- `radio` (scale) -- single-select, multi vertical view
+- `likert` -- single-select, multi horizontal view
+- `discrete-slider` -- single-select, stacked horizontal view
 
 You can find other example comment types in the `DEFAULT_CommentTypes` constant in `dc-comments.js`.  Just copy the same format, switching JSON to YAML.
 
