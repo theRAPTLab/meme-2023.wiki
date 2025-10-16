@@ -4,6 +4,8 @@
 
 **User Manual**
 - [Units](Units)
+  - [Unit Data Structures](unit-data-structures)
+  - [Using Units](using-units)
 - [Dataset Editing for Curriculum Development](Dataset-Editing-for-Curriculum-Development)
 
 ---
