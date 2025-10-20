@@ -8,6 +8,8 @@ NOTE: GitLab-originated "Merge Requests" are in the github repo as "Issues" labe
 
 # Major Releases
 
+See [Tags](https://github.com/theRAPTLab/meme-2023/tags) for the most up to date releases.
+
 - [v1.3.0](https://github.com/theRAPTLab/meme/releases/tag/v1.3.0-final) -- 2/2021
 - [v1.2.0](https://github.com/theRAPTLab/meme/releases/tag/v1.2.0-final) -- 6/5/2020 for the Fall 2020 studies.
 - [v1.1.0](https://github.com/theRAPTLab/meme/releases/tag/v1.1.0-final) -- 2/11/2020 for the February 2020 IU study.
