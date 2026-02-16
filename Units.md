@@ -5,6 +5,7 @@ To make it easier to define and manage projects for pilot studies, we've introdu
 * Resources -- Sources for the Evidence Library, including files like PDFs
 * Ratings -- e.g. "agree", "disagree"
 * Comment Types -- e.g. "Comment", "Need Evidence"
+* Preferences -- e.g. `theme.png`, `entityLabelWordLimit`
 
 Units are defined purely via files and folders.  This should make things very portable and easy to clone, backup, and manage.
 * Units are defined in relation to a classroom.  
