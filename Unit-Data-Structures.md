@@ -14,7 +14,8 @@
 Units are defined as a folder. 
 
 - You can have as many units as you want.
-- Resources are stored in `resources` folders in each unit folder
+- Resources are stored in `resources` folders in each unit folder.
+  - Add a `theme.png` image to override the default science background.
 - MEME will happily gulp down every `*.yaml` file and combine them all together.
 
 ```
@@ -22,6 +23,7 @@ Units are defined as a folder.
   /wetlands            # folder name works as id
     wetlands.yaml 
     /resources
+      theme.png        # image to display in left sidebar
       fish.pdf
       marsh.pdf
   /beavers
